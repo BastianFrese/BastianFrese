@@ -47,6 +47,7 @@ Keine externen Schriften.
 
 ## Offen
 
-- Profilbild ist noch der Standard-Avatar — größter Einzelgewinn bleibt.
+- Profilbild ist ein SpongeBob-Motiv — passt nicht zum technischen Rest des Profils.
+  Größter Einzelgewinn bleibt ein eigenes Bild.
 - Social-Previews müssen je Repo von Hand gesetzt werden (Settings → Social preview),
-  die API bietet dafür keinen Weg.
+  die API bietet dafür keinen Weg. Die PNGs liegen in `assets/social/`.
