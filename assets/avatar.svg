@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Bastian Frese — Monogramm">
+<style>
+  text { font-family: Segoe UI, system-ui, -apple-system, Helvetica, sans-serif; }
+  .mono { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; }
+  .grid { animation: drift 40s linear infinite; }
+  .cursor { animation: blink 1.2s steps(1) infinite; }
+  @keyframes drift { from { transform: translate(0,0); } to { transform: translate(40px,40px); } }
+  @keyframes blink { 0%,49% { opacity:1; } 50%,100% { opacity:0; } }
+  @media (prefers-reduced-motion: reduce) { .grid, .cursor { animation: none; } }
+</style>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="rgba(34,211,238,0.06)" stroke-width="1"/></pattern></defs>
+<rect width="800" height="800" fill="#0b0f19"/>
+<rect class="grid" x="-80" y="-80" width="960" height="960" fill="url(#grid)"/>
+
+<text x="400" y="520" font-size="420" font-weight="700" letter-spacing="-6" text-anchor="middle" fill="#e8eef8">BF</text>
+<rect x="328" y="568" width="170" height="12" rx="6" fill="#22d3ee"/>
+</svg>

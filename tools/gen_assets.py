@@ -171,6 +171,18 @@ def social(theme: str, p: dict, index: int) -> str:
     return "\n".join(parts)
 
 
+def avatar(theme: str = "dark") -> str:
+    """Profilbild: Monogramm auf demselben Raster wie Banner und Kacheln."""
+    c = THEMES[theme]
+    w = h = 800
+    parts = [head(w, h, c, "Bastian Frese — Monogramm")]
+    parts.append(f'<text x="400" y="520" font-size="420" font-weight="700" '
+                 f'letter-spacing="-6" text-anchor="middle" fill="{c["text"]}">BF</text>')
+    parts.append(f'<rect x="328" y="568" width="170" height="12" rx="6" fill="{c["accent"]}"/>')
+    parts.append("</svg>")
+    return "\n".join(parts)
+
+
 def main() -> None:
     ASSETS.mkdir(exist_ok=True)
     SOCIAL.mkdir(exist_ok=True)
@@ -184,6 +196,10 @@ def main() -> None:
             path = ASSETS / f"tile-{p['slug']}-{theme}.svg"
             path.write_text(tile(theme, p, i), encoding="utf-8")
             written.append(path)
+
+    path = ASSETS / "avatar.svg"
+    path.write_text(avatar(), encoding="utf-8")
+    written.append(path)
 
     for i, p in enumerate(PROJECTS, start=1):
         path = SOCIAL / f"{p['slug']}.svg"

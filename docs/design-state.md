@@ -35,6 +35,7 @@ Keine externen Schriften.
 - `assets/banner-{dark,light}.svg` — Kopf, 1280×300
 - `assets/tile-<slug>-{dark,light}.svg` — Projektkacheln, 420×150
 - `assets/social/<slug>.png` — Social-Previews 1280×640 (aus `social/*.svg` per Chrome)
+- `assets/avatar.svg` / `avatar.png` — Profilbild, Monogramm 800×800
 - `README.md` — Komposition, `<picture>` für Hell/Dunkel
 
 ## Entscheidungen
@@ -47,7 +48,7 @@ Keine externen Schriften.
 
 ## Offen
 
-- Profilbild ist ein SpongeBob-Motiv — passt nicht zum technischen Rest des Profils.
-  Größter Einzelgewinn bleibt ein eigenes Bild.
+- Profilbild: Monogramm „BF“ gebaut (`assets/avatar.png`), muss von Hand unter
+  github.com/settings/profile hochgeladen werden.
 - Social-Previews müssen je Repo von Hand gesetzt werden (Settings → Social preview),
   die API bietet dafür keinen Weg. Die PNGs liegen in `assets/social/`.
