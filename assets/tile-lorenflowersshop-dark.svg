@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150" role="img" aria-label="lorenflowersshop — Shop mit Checkout und PDF-Rechnungen">
+<style>
+  text { font-family: Segoe UI, system-ui, -apple-system, Helvetica, sans-serif; }
+  .mono { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; }
+  .grid { animation: drift 40s linear infinite; }
+  .cursor { animation: blink 1.2s steps(1) infinite; }
+  @keyframes drift { from { transform: translate(0,0); } to { transform: translate(40px,40px); } }
+  @keyframes blink { 0%,49% { opacity:1; } 50%,100% { opacity:0; } }
+  @media (prefers-reduced-motion: reduce) { .grid, .cursor { animation: none; } }
+</style>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="rgba(34,211,238,0.06)" stroke-width="1"/></pattern></defs>
+<rect width="420" height="150" fill="#0b0f19"/>
+<rect class="grid" x="-80" y="-80" width="580" height="310" fill="url(#grid)"/>
+
+<rect x="0.5" y="0.5" width="419" height="149" rx="12" fill="#111827" stroke="#1e2a3d"/>
+<text x="24" y="46" font-size="20" font-weight="600" fill="#e8eef8">lorenflowersshop</text>
+<text class="mono" x="396" y="44" font-size="12" fill="#46566f" text-anchor="end">04</text>
+<text x="24" y="76" font-size="13" fill="#93a1b8">Shop mit Checkout und PDF-Rechnungen</text>
+<line x1="24" y1="94" x2="396" y2="94" stroke="#1e2a3d"/>
+<text class="mono" x="24" y="120" font-size="12" fill="#22d3ee">C# · ASP.NET Core · MySQL</text>
+</svg>
