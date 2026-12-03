@@ -8,68 +8,41 @@ Anwendungsentwicklung mit Schwerpunkt **.NET/C#** — Web, Desktop und Sim-Racin
 
 ## Projekte
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/BastianFrese/Erdi-ERC">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/tile-erdi-erc-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="assets/tile-erdi-erc-light.svg">
-          <img alt="Erdi-ERC — Liga-Plattform für eine Sim-Racing-Community" src="assets/tile-erdi-erc-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/BastianFrese/ERCTelemetry">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/tile-erctelemetry-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="assets/tile-erctelemetry-light.svg">
-          <img alt="ERCTelemetry — Live-Telemetrie für F1 25" src="assets/tile-erctelemetry-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/BastianFrese/erc-launcher-1918">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/tile-erc-launcher-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="assets/tile-erc-launcher-light.svg">
-          <img alt="ERC Launcher — Launcher, Mod-Verwaltung und Relay" src="assets/tile-erc-launcher-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/BastianFrese/lorenflowersshop">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/tile-lorenflowersshop-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="assets/tile-lorenflowersshop-light.svg">
-          <img alt="lorenflowersshop — Online-Shop mit Checkout und PDF-Rechnungen" src="assets/tile-lorenflowersshop-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/BastianFrese/nexus-vault">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/tile-nexus-vault-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="assets/tile-nexus-vault-light.svg">
-          <img alt="nexus-vault — Das Obsidian-Vault als eigenes Fenster" src="assets/tile-nexus-vault-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/BastianFrese/portfolio-website">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/tile-portfolio-website-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="assets/tile-portfolio-website-light.svg">
-          <img alt="portfolio-website — Persönliche Seite, live auf bastian-frese.de" src="assets/tile-portfolio-website-light.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+<p>
+<a href="https://github.com/BastianFrese/Erdi-ERC"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tile-erdi-erc-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tile-erdi-erc-light.svg">
+  <img alt="Erdi-ERC — Liga-Plattform für eine Sim-Racing-Community" src="assets/tile-erdi-erc-light.svg" width="49%">
+</picture></a> <a href="https://github.com/BastianFrese/ERCTelemetry"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tile-erctelemetry-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tile-erctelemetry-light.svg">
+  <img alt="ERCTelemetry — Live-Telemetrie für F1 25" src="assets/tile-erctelemetry-light.svg" width="49%">
+</picture></a>
+</p>
+
+<p>
+<a href="https://github.com/BastianFrese/erc-launcher-1918"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tile-erc-launcher-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tile-erc-launcher-light.svg">
+  <img alt="ERC Launcher — Launcher, Mod-Verwaltung und Relay" src="assets/tile-erc-launcher-light.svg" width="49%">
+</picture></a> <a href="https://github.com/BastianFrese/lorenflowersshop"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tile-lorenflowersshop-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tile-lorenflowersshop-light.svg">
+  <img alt="lorenflowersshop — Online-Shop mit Checkout und PDF-Rechnungen" src="assets/tile-lorenflowersshop-light.svg" width="49%">
+</picture></a>
+</p>
+
+<p>
+<a href="https://github.com/BastianFrese/nexus-vault"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tile-nexus-vault-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tile-nexus-vault-light.svg">
+  <img alt="nexus-vault — Das Obsidian-Vault als eigenes Fenster" src="assets/tile-nexus-vault-light.svg" width="49%">
+</picture></a> <a href="https://github.com/BastianFrese/portfolio-website"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tile-portfolio-website-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tile-portfolio-website-light.svg">
+  <img alt="portfolio-website — Persönliche Seite, live auf bastian-frese.de" src="assets/tile-portfolio-website-light.svg" width="49%">
+</picture></a>
+</p>
 
 ## Aktivität
 
